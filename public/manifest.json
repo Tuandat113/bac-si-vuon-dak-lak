@@ -1,0 +1,10 @@
+{
+  "name": "Bác Sĩ Vườn Đắk Lắk - AI Nông Nghiệp",
+  "short_name": "Bác Sĩ Vườn",
+  "description": "Chẩn đoán sâu bệnh Cà phê, Sầu riêng, Hồ tiêu bằng AI, giọng nói tiếng Việt và cảnh báo thời tiết Đắk Lắk",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#15803d",
+  "lang": "vi"
+}

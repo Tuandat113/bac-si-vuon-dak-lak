@@ -1,0 +1,416 @@
+[
+  {
+    "id": "coffee-leaf-rust",
+    "crop": "coffee",
+    "name": "Bệnh rỉ sắt cà phê",
+    "scientificName": "Hemileia vastatrix",
+    "keySymptoms": [
+      "Mặt dưới lá xuất hiện các đốm tròn màu vàng cam dạng bột phấn",
+      "Mặt trên lá có vết vàng nhạt tương ứng",
+      "Lá rụng hàng loạt khiến cành trơ trụi, giảm năng suất vụ sau"
+    ],
+    "favorableWeather": "Mùa mưa Tây Nguyên, ẩm độ > 80%, nhiệt độ 21–25°C, vườn rậm rạp thiếu ánh sáng",
+    "organicTreatment": [
+      "Tỉa cành vượt, tạo tán thông thoáng để giảm ẩm độ trong tán",
+      "Bón phân cân đối NPK kết hợp phân hữu cơ hoai mục và nấm đối kháng Trichoderma",
+      "Phun dung dịch Bordeaux 1% hoặc chế phẩm sinh học gốc đồng hữu cơ định kỳ đầu mùa mưa"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Hexaconazole", "Azoxystrobin + Difenoconazole", "Propiconazole"],
+      "dosagePer16L": 20,
+      "unit": "ml",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "coffee-pink-disease",
+    "crop": "coffee",
+    "name": "Bệnh nấm hồng cà phê",
+    "scientificName": "Corticium salmonicolor",
+    "keySymptoms": [
+      "Trên cành và chùm quả xuất hiện lớp phấn màu trắng sau chuyển sang hồng phấn",
+      "Vỏ cành bị thối khô, quả non rụng hoặc khô đen trên cành",
+      "Thường phát sinh mạnh ở các chạc ba, cành khuất nắng"
+    ],
+    "favorableWeather": "Mưa dầm kéo dài, ẩm độ không khí rất cao (> 85%), vườn trồng dày",
+    "organicTreatment": [
+      "Cắt bỏ cành bị bệnh nặng đem ra khỏi vườn tiêu hủy để tránh lây lan bào tử",
+      "Dọn sạch cỏ dại, tỉa tán cho gió và ánh nắng lọt vào thân cây",
+      "Quét hoặc phun dung dịch Bordeaux 1% lên vùng chạc cành bị nấm"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Validamycin", "Hexaconazole", "Copper Oxychloride"],
+      "dosagePer16L": 25,
+      "unit": "ml",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "coffee-cercospora",
+    "crop": "coffee",
+    "name": "Bệnh đốm mắt cua (đốm nâu) cà phê",
+    "scientificName": "Cercospora coffeicola",
+    "keySymptoms": [
+      "Vết bệnh trên lá hình tròn, tâm xám trắng, viền nâu sẫm giống mắt cua",
+      "Xung quanh vết bệnh thường có quầng vàng rõ rệt",
+      "Trên quả tạo vết nâu đen lõm, làm quả chín sớm và lép nhân"
+    ],
+    "favorableWeather": "Cây thiếu dinh dưỡng, nắng gắt xen mưa rào, vườn thiếu cây che bóng",
+    "organicTreatment": [
+      "Bổ sung phân hữu cơ, kali và vi lượng giúp cây tăng sức đề kháng",
+      "Trồng cây che bóng hợp lý cho vườn cà phê kiến thiết cơ bản",
+      "Thu gom lá rụng quanh gốc đem ủ hoai có bổ sung Trichoderma"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Azoxystrobin", "Mancozeb", "Carbendazim + Flusilazole"],
+      "dosagePer16L": 30,
+      "unit": "g",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "coffee-anthracnose",
+    "crop": "coffee",
+    "name": "Bệnh thán thư khô cành khô quả cà phê",
+    "scientificName": "Colletotrichum gloeosporioides",
+    "keySymptoms": [
+      "Đầu cành khô dần từ ngọn vào trong, lá chuyển vàng rồi rụng",
+      "Quả có đốm nâu đen lõm, khô cứng và rụng từng chùm",
+      "Thường bùng phát nặng ở giai đoạn nuôi trái cuối mùa mưa"
+    ],
+    "favorableWeather": "Mưa nhiều, sương mù sáng sớm, cây mang trái quá sức thiếu dinh dưỡng",
+    "organicTreatment": [
+      "Bón đủ phân hữu cơ + kali giai đoạn nuôi trái để tránh cây suy kiệt",
+      "Cắt bỏ cành khô, quả đen mang ra khỏi vườn tiêu hủy",
+      "Phun chế phẩm sinh học Nano Đồng hoặc Chaetomium phòng bệnh sớm"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Prochloraz", "Difenoconazole + Azoxystrobin", "Mancozeb"],
+      "dosagePer16L": 25,
+      "unit": "ml",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "coffee-mealybug",
+    "crop": "coffee",
+    "name": "Rệp sáp hại chùm quả và rễ cà phê",
+    "scientificName": "Planococcus citri",
+    "keySymptoms": [
+      "Chùm quả, đọt non hoặc cổ rễ phủ lớp bột trắng bông như sáp",
+      "Kiến đen, kiến hôi bò nhiều quanh chùm quả và thân cây",
+      "Lá và quả xuất hiện nấm bồ hóng đen, quả còi cọc rụng sớm"
+    ],
+    "favorableWeather": "Mùa khô Tây Nguyên nóng ẩm, ít mưa, vườn nhiều kiến cộng sinh",
+    "organicTreatment": [
+      "Phun nước áp lực mạnh rửa trôi rệp kết hợp dầu khoáng sinh học hoặc nước xà phòng sinh học",
+      "Dùng nấm xanh Metarhizium hoặc nấm trắng Beauveria phun ướt đều chùm quả",
+      "Quét vôi gốc và dọn sạch cỏ để hạn chế kiến mang rệp lên tán"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Spirotetramat", "Buprofezin", "Dinotefuran"],
+      "dosagePer16L": 20,
+      "unit": "ml",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "coffee-twig-borer",
+    "crop": "coffee",
+    "name": "Mọt đục cành cà phê",
+    "scientificName": "Xylosandrus compactus",
+    "keySymptoms": [
+      "Trên cành thứ cấp có lỗ đục nhỏ bằng đầu kim kèm mạt gỗ trắng",
+      "Đoạn cành phía trên lỗ đục héo đột ngột, chuyển nâu đen và gãy",
+      "Chẻ dọc cành thấy đường hầm màu đen và ấu trùng mọt màu trắng"
+    ],
+    "favorableWeather": "Chuyển mùa từ mưa sang khô, vườn cà phê rậm rạp, độ ẩm cao",
+    "organicTreatment": [
+      "Cắt bỏ ngay các cành bị đục (cắt dưới lỗ đục 5cm) cho vào bao kín đem tiêu hủy",
+      "Đặt bẫy cồn (ethanol) treo trong vườn để thu hút và tiêu diệt mọt trưởng thành",
+      "Tỉa cành thông thoáng, giữ mật độ tán hợp lý"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Chlorantraniliprole", "Thiamethoxam", "Emamectin Benzoate"],
+      "dosagePer16L": 15,
+      "unit": "ml",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "durian-phytophthora",
+    "crop": "durian",
+    "name": "Bệnh xì mủ thối thân, thối trái sầu riêng",
+    "scientificName": "Phytophthora palmivora",
+    "keySymptoms": [
+      "Vỏ thân hoặc cành cấp 1 có vết sẫm ướt, chảy nhựa nâu đỏ (xì mủ)",
+      "Cạo nhẹ lớp vỏ thấy phần gỗ bên trong hóa nâu đen có mùi hôi",
+      "Trên trái xuất hiện vết thối nâu tròn, lan nhanh, có tơ nấm trắng khi trời ẩm"
+    ],
+    "favorableWeather": "Mưa lớn kéo dài, đất thoát nước kém, tủ gốc quá sát thân cây",
+    "organicTreatment": [
+      "Đào rãnh thoát nước ngay, dọn sạch cỏ và không đắp đất/tủ rơm sát cổ rễ",
+      "Cạo sạch vết bệnh trên thân (thu gom vỏ bệnh tiêu hủy) rồi quét dung dịch đồng hữu cơ hoặc Trichoderma đậm đặc",
+      "Tưới gốc định kỳ bằng chế phẩm nấm đối kháng Trichoderma + phân hữu cơ hoai mục"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Metalaxyl-M + Mancozeb", "Phosphorous Acid (Agri-Fos)", "Dimethomorph"],
+      "dosagePer16L": 40,
+      "unit": "g",
+      "preHarvestIntervalDays": 21
+    }
+  },
+  {
+    "id": "durian-leaf-blight",
+    "crop": "durian",
+    "name": "Bệnh cháy lá chết ngọn sầu riêng",
+    "scientificName": "Rhizoctonia solani",
+    "keySymptoms": [
+      "Lá xuất hiện vết úng nước xanh sẫm rồi chuyển nâu nhạt như bị bỏng nước sôi",
+      "Các lá bệnh dính chùm vào nhau bằng sợi tơ nấm trắng mảnh",
+      "Lá rụng nhiều, cành non khô chết từ ngọn xuống"
+    ],
+    "favorableWeather": "Mùa mưa ẩm độ cao > 85%, tán cây rậm, bón thừa đạm",
+    "organicTreatment": [
+      "Thu gom lá rụng và cành khô mang ra khỏi vườn tiêu hủy",
+      "Giảm phân đạm, tăng cường kali và canxi-bo giúp lá dày cứng",
+      "Tỉa cành tăm trong tán cho thông thoáng, phun chế phẩm sinh học Chaetomium"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Hexaconazole", "Validamycin", "Azoxystrobin + Difenoconazole"],
+      "dosagePer16L": 25,
+      "unit": "ml",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "durian-algal-spot",
+    "crop": "durian",
+    "name": "Bệnh đốm rong (tảo đỏ) sầu riêng",
+    "scientificName": "Cephaleuros virescens",
+    "keySymptoms": [
+      "Mặt trên lá già xuất hiện đốm tròn mịn như nhung màu xanh xám hoặc đỏ gạch",
+      "Trên cành non có mảng tảo làm nứt vỏ, cành kém phát triển",
+      "Giảm mạnh khả năng quang hợp của bộ lá"
+    ],
+    "favorableWeather": "Mưa nhiều, vườn rợp bóng, thiếu ánh nắng trực tiếp",
+    "organicTreatment": [
+      "Tỉa cành tạo tán mở để ánh sáng chiếu đều vào trong tán",
+      "Phun dung dịch Bordeaux 1% hoặc đồng hữu cơ rửa vườn sau thu hoạch",
+      "Bón phân cân đối giúp cây ra cơi đọt khỏe mạnh"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Copper Hydroxide", "Copper Oxychloride", "Cuprous Oxide"],
+      "dosagePer16L": 30,
+      "unit": "g",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "durian-anthracnose",
+    "crop": "durian",
+    "name": "Bệnh thán thư lá và trái sầu riêng",
+    "scientificName": "Colletotrichum zibethinum",
+    "keySymptoms": [
+      "Vết bệnh bắt đầu từ mép hoặc chóp lá, hình vòng đồng tâm màu nâu sẫm",
+      "Phần mô bệnh khô giòn dễ rách, làm lá cháy từng mảng lớn",
+      "Trên trái non gây vết thối nâu lõm làm rụng trái"
+    ],
+    "favorableWeather": "Sương muối, mưa phùn xen nắng, cây suy yếu sau mang trái",
+    "organicTreatment": [
+      "Tỉa bỏ lá bệnh nặng, vệ sinh vườn sạch sẽ sau mỗi vụ thu hoạch",
+      "Phun bổ sung trung vi lượng (Canxi, Silic) giúp thành tế bào lá cứng cáp",
+      "Dùng chế phẩm sinh học Nano Bạc hoặc Nano Đồng phòng định kỳ"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Difenoconazole", "Azoxystrobin", "Prochloraz"],
+      "dosagePer16L": 20,
+      "unit": "ml",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "durian-psyllid",
+    "crop": "durian",
+    "name": "Rầy xanh (rầy phấn) hại đọt non sầu riêng",
+    "scientificName": "Allocaridara malayensis",
+    "keySymptoms": [
+      "Đọt non và lá mới mở bị chích hút có nhiều chấm vàng nhỏ li ti",
+      "Lá non xoăn lại, cháy mép rồi rụng sớm khiến cây còi cọc",
+      "Mặt dưới lá non có ấu trùng rầy phủ lớp phấn trắng nhỏ nhảy khi chạm vào"
+    ],
+    "favorableWeather": "Thời điểm cây ra cơi đọt non rộ, thời tiết nắng ấm xen mưa nhẹ",
+    "organicTreatment": [
+      "Điều khiển cây ra đọt đồng loạt để dễ quản lý rầy trong một đợt ngắn",
+      "Phun dầu khoáng sinh học hoặc dịch chiết Neem (Azadirachtin) khi mũi giáo mới nhú",
+      "Bảo vệ thiên địch tự nhiên như bọ rùa, nhện bắt mồi trong vườn"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Thiamethoxam", "Imidacloprid", "Pymetrozine"],
+      "dosagePer16L": 15,
+      "unit": "g",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "durian-red-mite",
+    "crop": "durian",
+    "name": "Nhện đỏ hại lá sầu riêng",
+    "scientificName": "Eutetranychus orientalis",
+    "keySymptoms": [
+      "Mặt trên lá xuất hiện lớp bụi trắng li ti, lá chuyển màu vàng đồng xỉn",
+      "Quan sát kỹ thấy nhện đỏ rất nhỏ di chuyển nhanh trên mặt lá",
+      "Nặng khiến lá rụng hàng loạt vào mùa khô, trái chậm lớn"
+    ],
+    "favorableWeather": "Mùa khô Tây Nguyên nắng nóng, độ ẩm thấp, ít mưa",
+    "organicTreatment": [
+      "Tưới phun mưa lên tán cây vào sáng sớm để tăng ẩm và rửa trôi nhện",
+      "Phun dầu khoáng sinh học hoặc chế phẩm chiết xuất tỏi-ớt-gừng sinh học",
+      "Hạn chế phun thuốc trừ sâu phổ rộng làm chết thiên địch của nhện đỏ"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Abamectin", "Pyridaben", "Propargite"],
+      "dosagePer16L": 15,
+      "unit": "ml",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "pepper-quick-wilt",
+    "crop": "pepper",
+    "name": "Bệnh chết nhanh hồ tiêu",
+    "scientificName": "Phytophthora capsici",
+    "keySymptoms": [
+      "Lá héo rũ đột ngột toàn trụ nhưng vẫn còn xanh, sau đó rụng đốt và rụng lá rất nhanh",
+      "Gốc thân sát mặt đất thâm đen, thối nhũn, bóc vỏ thấy mạch gỗ nâu đen",
+      "Lây lan cực nhanh theo dòng nước chảy tràn trong vườn"
+    ],
+    "favorableWeather": "Mưa lớn kéo dài, vườn đọng nước cục bộ, đất bí chặt pH thấp",
+    "organicTreatment": [
+      "Đào rãnh thoát nước sâu quanh vườn và cô lập ngay trụ tiêu bị bệnh để không lây nước sang trụ khỏe",
+      "Nhổ bỏ và tiêu hủy trụ chết nặng, rắc vôi bột khử trùng hố đất",
+      "Tưới gốc định kỳ cho toàn vườn bằng chế phẩm nấm đối kháng Trichoderma + phân chuồng ủ hoai"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Metalaxyl-M + Mancozeb", "Fosetyl-Aluminium", "Dimethomorph"],
+      "dosagePer16L": 40,
+      "unit": "g",
+      "preHarvestIntervalDays": 21
+    }
+  },
+  {
+    "id": "pepper-slow-wilt",
+    "crop": "pepper",
+    "name": "Bệnh chết chậm (vàng lá thối rễ) hồ tiêu",
+    "scientificName": "Meloidogyne spp. + Fusarium solani",
+    "keySymptoms": [
+      "Lá vàng dần từ dưới gốc lên trên, rụng lá và rụng đốt chậm trong nhiều tháng",
+      "Đào rễ kiểm tra thấy rễ tơ bị thối đen hoặc có nhiều nốt sần (u sưng) do tuyến trùng",
+      "Cây sinh trưởng kém, gié tiêu ngắn và rụng hạt"
+    ],
+    "favorableWeather": "Đất chua (pH < 5.0), thiếu hữu cơ, lạm dụng phân hóa học nhiều năm",
+    "organicTreatment": [
+      "Bón vôi nâng pH đất lên 5.5–6.5 trước mùa mưa",
+      "Tăng cường bón phân hữu cơ hoai mục kết hợp chế phẩm sinh học trừ tuyến trùng (Paecilomyces / Chitosan / dịch chiết tỏi)",
+      "Không làm đứt rễ khi làm cỏ; để thảm cỏ thấp giữ ẩm và hệ vi sinh đất"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Fluopyram", "Abamectin (tưới gốc)", "Carbendazim + Metalaxyl"],
+      "dosagePer16L": 25,
+      "unit": "ml",
+      "preHarvestIntervalDays": 21
+    }
+  },
+  {
+    "id": "pepper-anthracnose",
+    "crop": "pepper",
+    "name": "Bệnh thán thư (đốm đen) hồ tiêu",
+    "scientificName": "Colletotrichum gloeosporioides",
+    "keySymptoms": [
+      "Đầu lá hoặc mép lá xuất hiện vết cháy nâu đen có viền vàng, lan vào phiến lá",
+      "Trên gié bông và hạt non có vết thâm đen làm rụng gié hàng loạt",
+      "Thường nặng ở các trụ tiêu trồng trên trụ sống rậm bóng"
+    ],
+    "favorableWeather": "Mưa nhiều xen gió mạnh làm xây xát lá, ẩm độ cao > 80%",
+    "organicTreatment": [
+      "Rong tỉa cành trụ sống (muồng, lồng mức) cho thoáng nắng đầu mùa mưa",
+      "Thu gom lá và gié bệnh rụng dưới gốc đem tiêu hủy",
+      "Phun phòng bằng dung dịch Bordeaux 1% hoặc chế phẩm sinh học Nano Đồng"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Azoxystrobin + Difenoconazole", "Prochloraz", "Mancozeb"],
+      "dosagePer16L": 20,
+      "unit": "ml",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "pepper-algal-spot",
+    "crop": "pepper",
+    "name": "Bệnh đốm tảo (rong rêu) hồ tiêu",
+    "scientificName": "Cephaleuros virescens",
+    "keySymptoms": [
+      "Mặt trên lá già xuất hiện nhiều đốm tròn nhung màu xanh xám hoặc cam gạch",
+      "Dây thân và cành lươn bám mảng rêu xanh làm cây kém quang hợp",
+      "Lá già vàng và rụng sớm hơn bình thường"
+    ],
+    "favorableWeather": "Vườn rậm rạp, thiếu nắng, ẩm độ không khí cao kéo dài",
+    "organicTreatment": [
+      "Rong cành cây trụ sống để tăng ánh sáng và lưu thông gió",
+      "Cắt tỉa dây lươn sát gốc cách mặt đất 30–40cm",
+      "Phun dung dịch Bordeaux 1% rửa vườn đầu và cuối mùa mưa"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Copper Hydroxide", "Copper Oxychloride"],
+      "dosagePer16L": 30,
+      "unit": "g",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "pepper-mealybug",
+    "crop": "pepper",
+    "name": "Rệp sáp hại gốc và gié hồ tiêu",
+    "scientificName": "Planococcus spp.",
+    "keySymptoms": [
+      "Gốc rễ hoặc gié tiêu bám đầy rệp trắng dạng bông sáp",
+      "Lá trên trụ chuyển vàng héo tương tự triệu chứng thiếu nước",
+      "Xuất hiện nhiều kiến đen làm tổ quanh gốc tiêu"
+    ],
+    "favorableWeather": "Mùa khô kéo dài, đất tơi khô, nhiều kiến cộng sinh quanh gốc",
+    "organicTreatment": [
+      "Tưới đẫm gốc bằng chế phẩm nấm xanh Metarhizium hoặc nấm trắng Beauveria",
+      "Phun dầu khoáng sinh học lên gié tiêu bị rệp vào chiều mát",
+      "Dọn sạch tàn dư thực vật mục sát gốc để hạn chế nơi trú ẩn của kiến"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Spirotetramat", "Dinotefuran", "Thiamethoxam"],
+      "dosagePer16L": 20,
+      "unit": "ml",
+      "preHarvestIntervalDays": 14
+    }
+  },
+  {
+    "id": "pepper-lace-bug",
+    "crop": "pepper",
+    "name": "Bọ xít lưới hại bông và lá non hồ tiêu",
+    "scientificName": "Diconocoris hewetti",
+    "keySymptoms": [
+      "Đọt non và gié bông mới ra bị chích hút chuyển màu nâu đen rồi rụng",
+      "Mặt dưới lá non có côn trùng nhỏ cánh dạng lưới màu đen nâu",
+      "Làm giảm mạnh tỷ lệ đậu hạt ở đầu mùa mưa"
+    ],
+    "favorableWeather": "Đầu mùa mưa Tây Nguyên khi tiêu bắt đầu ra bông rộ, trời mát ẩm",
+    "organicTreatment": [
+      "Rong tỉa trụ sống thông thoáng vì bọ xít lưới rất thích nơi rợp bóng",
+      "Phun chế phẩm sinh học gốc nấm Beauveria hoặc dầu Neem vào sáng sớm",
+      "Thăm vườn thường xuyên giai đoạn tiêu nhú cựa gà đến trổ bông"
+    ],
+    "chemicalTreatment": {
+      "activeIngredients": ["Thiamethoxam", "Acetamiprid", "Emamectin Benzoate"],
+      "dosagePer16L": 15,
+      "unit": "ml",
+      "preHarvestIntervalDays": 14
+    }
+  }
+]
