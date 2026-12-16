@@ -8,7 +8,7 @@ import {
 import type { CropType } from "@/types/agri";
 
 const GROQ_JSON_INSTRUCTION = `
-QUAN TRỌNG: Chỉ trả về DUY NHẤT một đối tượng JSON hợp lệ (không thêm markdown, không giải thích ngoài JSON) với đúng các trường sau:
+QUAN TRỌNG: Chỉ trả về DUY NHẤT một đối tượng JSON hợp lệ (không thêm markdown, không giải thích ngoài JSON), viết ngắn gọn súc tích (mỗi mảng 2-3 ý ngắn) với đúng các trường sau:
 {
   "isValidImage": boolean,
   "invalidReason": string,
@@ -42,6 +42,7 @@ async function diagnoseWithGroq(
     body: JSON.stringify({
       model: "qwen/qwen3.8-27b",
       temperature: 0.2,
+      max_tokens: 950,
       response_format: { type: "json_object" },
       messages: [
         {
